@@ -1,0 +1,17 @@
+quarkus:
+  http:
+    port: 18081
+  header-common:
+    Authorization: prueba-propeerties-quarkus
+    number: 123
+  header-business:
+    app-code: AKSP
+    susbcription: 123as1d
+  log:
+    level: INFO
+    category:
+      "org.hlm.quarkus":
+        level: TRACE
+#    console:
+#      format: '%d{HH:mm:ss} %-5p [%c{2.}] (%t) %s%e%n'
+      
